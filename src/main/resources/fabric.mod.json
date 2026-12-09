@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "facehud",
+  "version": "1.0.0+26.3",
+  "name": "FaceHUD",
+  "description": "Lightweight 2D/3D HUD face portrait with Punchy! Moves expression support, armor hiding, and smart FPS caching.",
+  "authors": [
+    "GreenshiftMC"
+  ],
+  "contact": {
+    "sources": "https://github.com/GreenshiftMC/FaceHUD",
+    "issues": "https://github.com/GreenshiftMC/FaceHUD/issues"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.greenshiftmc.facehud.FaceHudClient"
+    ],
+    "modmenu": [
+      "com.greenshiftmc.facehud.compat.FaceHudModMenu"
+    ]
+  },
+  "mixins": [
+    "facehud.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "yet_another_config_lib_v3": "*",
+    "modmenu": "*"
+  }
+}

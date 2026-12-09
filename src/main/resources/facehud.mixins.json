@@ -1,0 +1,20 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.greenshiftmc.facehud.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GuiGraphicsExtractorAccessor",
+    "PlayerModelMixin",
+    "LivingEntityRendererMixin",
+    "AvatarRendererMixin",
+    "ModelMixin",
+    "EmfModelPartRootMixin",
+    "EmfCompatPoseManagerMixin",
+    "EmfCompatBodyPartSyncMixin",
+    "TouchMotionDrawnEntitiesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
