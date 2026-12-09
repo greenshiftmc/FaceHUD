@@ -3,13 +3,13 @@
   "id": "facehud",
   "version": "1.0.0+26.3",
   "name": "FaceHUD",
-  "description": "Lightweight 2D/3D HUD face portrait with Punchy! Moves expression support, armor hiding, and smart FPS caching.",
+  "description": "Lightweight 2D/3D HUD face portrait with Punchy! Moves expression support, armor hiding, and smart FPS caching. Fully coded by Gemini and tested by humans.",
   "authors": [
-    "GreenshiftMC"
+    "greenshiftmc"
   ],
   "contact": {
-    "sources": "https://github.com/GreenshiftMC/FaceHUD",
-    "issues": "https://github.com/GreenshiftMC/FaceHUD/issues"
+    "sources": "https://github.com/greenshiftmc/FaceHUD",
+    "issues": "https://github.com/greenshiftmc/FaceHUD/issues"
   },
   "license": "MIT",
   "environment": "client",
