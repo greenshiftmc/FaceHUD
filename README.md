@@ -21,5 +21,8 @@ Tested and supported with:
 - **Fabric API**
 - **Optional:** [Mod Menu](https://modrinth.com/mod/modmenu) and [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) for in-game configuration.
 
+- ## AI Disclosure
+This mod was fully coded by Gemini and tested by humans.
+
 ## License
 Licensed under the [MIT License](LICENSE).
