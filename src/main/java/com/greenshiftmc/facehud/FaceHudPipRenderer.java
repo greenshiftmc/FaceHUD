@@ -40,6 +40,7 @@ public final class FaceHudPipRenderer extends PictureInPictureRenderer<FaceHudRe
         try {
             super.prepare(state, guiRenderState, featureRenderDispatcher, guiScale);
         } finally {
+            FaceHudContext.restoreIsolatedModel();
             FaceHudContext.leaveEtfEmfGui(prevInGui);
             FaceHudContext.endPortraitRender();
         }

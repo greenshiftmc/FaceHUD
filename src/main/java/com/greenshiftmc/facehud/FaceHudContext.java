@@ -38,6 +38,9 @@ public final class FaceHudContext {
     private static Method punchyEnterGuiDoll;
     private static Method punchyLeaveGuiDoll;
 
+    private static boolean spatialLookedUp = false;
+    private static Field spatialExtractingScreenField;
+
     private static boolean etfEmfLookedUp = false;
     private static Field emfIsInGuiField;
     private static Class<?> holdsEtfStateClass;
@@ -146,6 +149,45 @@ public final class FaceHudContext {
                 punchyLeaveGuiDoll.invoke(null);
             } catch (Throwable ignored) {
             }
+        }
+    }
+
+    private static void initSpatialGuiBridge() {
+        if (spatialLookedUp) {
+            return;
+        }
+        spatialLookedUp = true;
+        try {
+            Class<?> rendererClass = Class.forName("org.tastytrash.spatialGUI.render.SpatialGUIRenderer");
+            Field field = rendererClass.getDeclaredField("isExtractingScreen");
+            field.setAccessible(true);
+            spatialExtractingScreenField = field;
+        } catch (Throwable ignored) {
+            spatialExtractingScreenField = null;
+        }
+    }
+
+    public static boolean enterSpatialGuiExtract() {
+        initSpatialGuiBridge();
+        if (spatialExtractingScreenField == null) {
+            return false;
+        }
+        try {
+            boolean prev = spatialExtractingScreenField.getBoolean(null);
+            spatialExtractingScreenField.setBoolean(null, true);
+            return prev;
+        } catch (Throwable ignored) {
+            return false;
+        }
+    }
+
+    public static void leaveSpatialGuiExtract(boolean prev) {
+        if (spatialExtractingScreenField == null) {
+            return;
+        }
+        try {
+            spatialExtractingScreenField.setBoolean(null, prev);
+        } catch (Throwable ignored) {
         }
     }
 

@@ -99,9 +99,11 @@ public final class FaceHudRenderer {
         EntityRenderState rawState;
         FaceHudContext.beginPortraitRender();
         FaceHudContext.enterExternalGuiDoll();
+        boolean prevSpatialExtract = FaceHudContext.enterSpatialGuiExtract();
         try {
             rawState = dispatcher.extractEntity(player, partialTick);
         } finally {
+            FaceHudContext.leaveSpatialGuiExtract(prevSpatialExtract);
             FaceHudContext.leaveExternalGuiDoll();
             FaceHudContext.endPortraitRender();
         }
@@ -118,7 +120,7 @@ public final class FaceHudRenderer {
 
         state.walkAnimationPos = 0.0F;
         state.walkAnimationSpeed = 0.0F;
-        state.speedValue = 0.0F;
+        state.speedValue = 1.0F;
         state.pose = Pose.STANDING;
         state.isInWater = false;
         state.isAutoSpinAttack = false;

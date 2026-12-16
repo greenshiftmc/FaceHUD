@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "facehud",
-  "version": "1.0.0+26.3",
+  "version": "1.0.1+26.3",
   "name": "FaceHUD",
   "description": "Lightweight 2D/3D HUD face portrait with Punchy! Moves expression support, armor hiding, and smart FPS caching. Fully coded by Gemini and tested by humans.",
   "authors": [
