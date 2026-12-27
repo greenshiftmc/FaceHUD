@@ -19,7 +19,7 @@ Tested and supported with:
 - **Minecraft:** 26.3 (Fabric)
 - **Fabric Loader:** 0.18.0+
 - **Fabric API**
-- **Optional:** [Mod Menu](https://modrinth.com/mod/modmenu) and [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) for in-game configuration.
+- **Optional:** [Mod Menu](https://modrinth.com/mod/modmenu) for in-game configuration.
 
 ## AI Disclosure
 This mod was fully coded by Gemini and tested by humans.
